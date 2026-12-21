@@ -1,0 +1,645 @@
+{
+  "schema": 1,
+  "date": "2026-12-21",
+  "resultSummary": "White checkmated in 73 turns.",
+  "playerColor": "white",
+  "playerTurns": 3,
+  "targetResult": {
+    "kind": "winner",
+    "winner": "white",
+    "reason": "checkmate"
+  },
+  "solutionActions": [
+    {
+      "type": "select-god",
+      "godId": "anubis"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "construction"
+    },
+    {
+      "type": "square",
+      "square": "h7"
+    },
+    {
+      "type": "square",
+      "square": "h8"
+    },
+    {
+      "type": "select-god",
+      "godId": "chiron"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "gallop"
+    },
+    {
+      "type": "square",
+      "square": "h5"
+    },
+    {
+      "type": "square",
+      "square": "g4"
+    },
+    {
+      "type": "select-god",
+      "godId": "teles"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "resonance"
+    },
+    {
+      "type": "square",
+      "square": "g1"
+    },
+    {
+      "type": "square",
+      "square": "f3"
+    },
+    {
+      "type": "select-god",
+      "godId": "quetzacoatl"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "flight"
+    },
+    {
+      "type": "square",
+      "square": "f5"
+    },
+    {
+      "type": "square",
+      "square": "f4"
+    },
+    {
+      "type": "preview-upgrade",
+      "godId": "anubis",
+      "abilityId": "monument"
+    },
+    {
+      "type": "upgrade",
+      "abilityId": "monument"
+    },
+    {
+      "type": "preview-upgrade",
+      "godId": "chiron",
+      "abilityId": "charge"
+    },
+    {
+      "type": "upgrade",
+      "abilityId": "charge"
+    },
+    {
+      "type": "select-god",
+      "godId": "teles"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "resonance"
+    },
+    {
+      "type": "square",
+      "square": "h8"
+    },
+    {
+      "type": "square",
+      "square": "h4"
+    }
+  ],
+  "state": {
+    "phase": "play",
+    "gameMode": "local",
+    "aiDifficulty": 10,
+    "board": {
+      "c2": {
+        "id": "white-pawn-2",
+        "type": "pawn",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": false,
+        "status": {}
+      },
+      "f2": {
+        "id": "white-king-4",
+        "type": "king",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": true,
+        "status": {}
+      },
+      "g1": {
+        "id": "white-knight-6",
+        "type": "knight",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": false,
+        "status": {}
+      },
+      "c3": {
+        "id": "white-knight-1",
+        "type": "knight",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": true,
+        "status": {}
+      },
+      "f5": {
+        "id": "black-pawn-5",
+        "type": "pawn",
+        "color": "black",
+        "controller": "black",
+        "hasMoved": true,
+        "status": {}
+      },
+      "h5": {
+        "id": "black-king-4",
+        "type": "king",
+        "color": "black",
+        "controller": "black",
+        "hasMoved": true,
+        "status": {}
+      },
+      "h7": {
+        "id": "white-rook-0",
+        "type": "rook",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": true,
+        "status": {
+          "hexedBy": "black",
+          "polymorphed": 1
+        }
+      },
+      "d2": {
+        "id": "white-bishop-2",
+        "type": "bishop",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": true,
+        "status": {}
+      },
+      "g5": {
+        "id": "white-monument-45",
+        "type": "rook",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": true,
+        "status": {
+          "polymorphed": 3
+        }
+      }
+    },
+    "players": {
+      "white": {
+        "name": "White Level 10 CPU",
+        "color": "white",
+        "gods": [
+          "anubis",
+          "artemis",
+          "teles"
+        ],
+        "godSkins": {
+          "anubis": "base",
+          "artemis": "base",
+          "teles": "base"
+        },
+        "orbs": {
+          "white": 3,
+          "black": 21
+        },
+        "graveyard": [
+          {
+            "piece": {
+              "id": "white-bishop-5",
+              "type": "bishop",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 10,
+            "capturedFrom": "a6"
+          },
+          {
+            "piece": {
+              "id": "white-pawn-5",
+              "type": "pawn",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": false,
+              "status": {}
+            },
+            "capturedOnTurn": 18,
+            "capturedFrom": "f2"
+          },
+          {
+            "piece": {
+              "id": "white-pawn-7",
+              "type": "pawn",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 20,
+            "capturedFrom": "h4"
+          },
+          {
+            "piece": {
+              "id": "white-queen-3",
+              "type": "queen",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 24,
+            "capturedFrom": "e7"
+          },
+          {
+            "piece": {
+              "id": "white-pawn-1",
+              "type": "pawn",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": false,
+              "status": {}
+            },
+            "capturedOnTurn": 27,
+            "capturedFrom": "b2"
+          },
+          {
+            "piece": {
+              "id": "white-pawn-4",
+              "type": "pawn",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 27,
+            "capturedFrom": "e3"
+          },
+          {
+            "piece": {
+              "id": "white-pawn-3",
+              "type": "pawn",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 34,
+            "capturedFrom": "d4"
+          },
+          {
+            "piece": {
+              "id": "white-monument-27",
+              "type": "rook",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 40,
+            "capturedFrom": "d7"
+          },
+          {
+            "piece": {
+              "id": "white-pawn-6",
+              "type": "pawn",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": false,
+              "status": {
+                "hexedBy": "black"
+              }
+            },
+            "capturedOnTurn": 45,
+            "capturedFrom": "g2"
+          },
+          {
+            "piece": {
+              "id": "white-pawn-0",
+              "type": "pawn",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 45,
+            "capturedFrom": "a4"
+          },
+          {
+            "piece": {
+              "id": "white-rook-7",
+              "type": "rook",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 54,
+            "capturedFrom": "a6"
+          }
+        ],
+        "upgrades": {
+          "construction": 3,
+          "harden": 3,
+          "monument": 2,
+          "take-cover": 2,
+          "stealth": 2,
+          "snipe": 2,
+          "resonance": 2,
+          "lure": 2,
+          "enchant": 2
+        }
+      },
+      "black": {
+        "name": "Black Level 10 CPU",
+        "color": "black",
+        "gods": [
+          "chiron",
+          "salem",
+          "quetzacoatl"
+        ],
+        "godSkins": {
+          "chiron": "base",
+          "salem": "base",
+          "quetzacoatl": "base"
+        },
+        "orbs": {
+          "white": 2,
+          "black": 7
+        },
+        "graveyard": [
+          {
+            "piece": {
+              "id": "black-knight-1",
+              "type": "knight",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 9,
+            "capturedFrom": "a6"
+          },
+          {
+            "piece": {
+              "id": "black-pawn-4",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 11,
+            "capturedFrom": "e6"
+          },
+          {
+            "piece": {
+              "id": "black-rook-7",
+              "type": "rook",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 21,
+            "capturedFrom": "f5"
+          },
+          {
+            "piece": {
+              "id": "black-knight-6",
+              "type": "knight",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 21,
+            "capturedFrom": "f2"
+          },
+          {
+            "piece": {
+              "id": "black-queen-3",
+              "type": "queen",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 23,
+            "capturedFrom": "e7"
+          },
+          {
+            "piece": {
+              "id": "black-pawn-6",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 25,
+            "capturedFrom": "h4"
+          },
+          {
+            "piece": {
+              "id": "black-pawn-2",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 35,
+            "capturedFrom": "d4"
+          },
+          {
+            "piece": {
+              "id": "black-bishop-5",
+              "type": "bishop",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 37,
+            "capturedFrom": "g6"
+          },
+          {
+            "piece": {
+              "id": "black-pawn-3",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": false,
+              "status": {}
+            },
+            "capturedOnTurn": 39,
+            "capturedFrom": "d7"
+          },
+          {
+            "piece": {
+              "id": "black-bishop-2",
+              "type": "bishop",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 41,
+            "capturedFrom": "d7"
+          },
+          {
+            "piece": {
+              "id": "black-pawn-1",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 47,
+            "capturedFrom": "a5"
+          },
+          {
+            "piece": {
+              "id": "black-pawn-0",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 53,
+            "capturedFrom": "a6"
+          },
+          {
+            "piece": {
+              "id": "black-rook-0",
+              "type": "rook",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 55,
+            "capturedFrom": "a6"
+          },
+          {
+            "piece": {
+              "id": "black-pawn-7",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 67,
+            "capturedFrom": "g5"
+          }
+        ],
+        "upgrades": {
+          "gallop": 3,
+          "mount": 3,
+          "charge": 2,
+          "hex": 2,
+          "poison-cloud": 2,
+          "polymorph": 2,
+          "flight": 2,
+          "air-lift": 2,
+          "air-strike": 2
+        }
+      }
+    },
+    "activeColor": "white",
+    "whitePlayer": 1,
+    "draft": {
+      "order": [
+        "white",
+        "black",
+        "black",
+        "white",
+        "white",
+        "black"
+      ],
+      "pickIndex": 6,
+      "available": [
+        "kangus",
+        "death",
+        "leonidas",
+        "medusa",
+        "midas",
+        "ares"
+      ]
+    },
+    "rested": [
+      "artemis",
+      "salem"
+    ],
+    "round": 12,
+    "turn": 69,
+    "upgradeQueue": [],
+    "legalTargets": [],
+    "bananas": [],
+    "stealth": {
+      "white": [],
+      "black": []
+    },
+    "orbAnimations": [],
+    "nextOrbAnimationId": 40,
+    "captureAnimations": [],
+    "nextCaptureAnimationId": 22,
+    "nextPresentationId": 246,
+    "matchStats": {
+      "version": 1,
+      "gamesPlayed": 1,
+      "stalemates": 0,
+      "wins": [],
+      "seats": {},
+      "currentGame": {
+        "seats": {}
+      }
+    },
+    "history": [
+      "Black used Polymorph with Salem on Rook at g5.",
+      "White used Take Cover with Artemis: Rook at g2 -> g5.",
+      "Black upgraded Mount with Chiron to level 3.",
+      "White upgraded Harden with Anubis to level 3.",
+      "Black used Slither with Quetzacoatl: Pawn at g6 -> g5.",
+      "White used Take Cover with Artemis: Bishop at g5 -> d2.",
+      "Black used Polymorph with Salem on Rook at h7.",
+      "White used Construction with Anubis: Rook at a7 -> h7.",
+      "Black used Gallop with Chiron: King at h6 -> h5.",
+      "White used Sing with Teles: Bishop at f6 -> g5.",
+      "Black upgraded Gallop with Chiron to level 3.",
+      "White upgraded Construction with Anubis to level 3.",
+      "Black used Hex with Salem: King at h7 -> h6.",
+      "White used Construction with Anubis: Rook at a6 -> a7.",
+      "Black used Slither with Quetzacoatl: King at g7 -> h7.",
+      "White used Sing with Teles: Bishop at g5 -> f6.",
+      "Black used Gallop with Chiron: King at f7 -> g7.",
+      "White used Take Cover with Artemis: Rook at a5 -> a6.",
+      "Black upgraded Air Strike with Quetzacoatl to level 2.",
+      "White upgraded Enchant with Teles to level 2.",
+      "Black used Hex with Salem: Rook at a8 -> a6.",
+      "White used Take Cover with Artemis: Rook at b6 -> a6.",
+      "Black used Gallop with Chiron: King at e6 -> f7.",
+      "White used Construction with Anubis: Rook at b7 -> b6.",
+      "Black used Slither with Quetzacoatl: King at f6 -> e6.",
+      "White used Sing with Teles: Bishop at c1 -> g5.",
+      "Black upgraded Air Lift with Quetzacoatl to level 2.",
+      "White upgraded Lure with Teles to level 2.",
+      "Black used Slither with Quetzacoatl: Pawn at a7 -> a6.",
+      "White used Take Cover with Artemis: Rook at a1 -> a5."
+    ],
+    "notice": "White to act. Choose an available god.",
+    "lastAction": "Black used Polymorph with Salem on Rook at g5."
+  }
+}
