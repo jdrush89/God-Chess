@@ -1,0 +1,754 @@
+{
+  "schema": 1,
+  "date": "2026-12-22",
+  "resultSummary": "White won by king capture in 67 turns.",
+  "playerColor": "white",
+  "playerTurns": 5,
+  "targetResult": {
+    "kind": "winner",
+    "winner": "white",
+    "reason": "king-death"
+  },
+  "solutionActions": [
+    {
+      "type": "select-god",
+      "godId": "chiron"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "gallop"
+    },
+    {
+      "type": "square",
+      "square": "g2"
+    },
+    {
+      "type": "square",
+      "square": "d2"
+    },
+    {
+      "type": "select-god",
+      "godId": "midas"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "barter"
+    },
+    {
+      "type": "square",
+      "square": "d4"
+    },
+    {
+      "type": "square",
+      "square": "e5"
+    },
+    {
+      "type": "preview-upgrade",
+      "godId": "chiron",
+      "abilityId": "gallop"
+    },
+    {
+      "type": "upgrade",
+      "abilityId": "gallop"
+    },
+    {
+      "type": "preview-upgrade",
+      "godId": "medusa",
+      "abilityId": "captivate"
+    },
+    {
+      "type": "upgrade",
+      "abilityId": "captivate"
+    },
+    {
+      "type": "select-god",
+      "godId": "kangus"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "ritual-sacrifice"
+    },
+    {
+      "type": "square",
+      "square": "d2"
+    },
+    {
+      "type": "square",
+      "square": "d5"
+    },
+    {
+      "type": "select-god",
+      "godId": "midas"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "barter"
+    },
+    {
+      "type": "square",
+      "square": "e5"
+    },
+    {
+      "type": "square",
+      "square": "e4"
+    },
+    {
+      "type": "barter",
+      "give": "white"
+    },
+    {
+      "type": "select-god",
+      "godId": "chiron"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "gallop"
+    },
+    {
+      "type": "square",
+      "square": "d5"
+    },
+    {
+      "type": "square",
+      "square": "a5"
+    },
+    {
+      "type": "select-god",
+      "godId": "medusa"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "captivate"
+    },
+    {
+      "type": "square",
+      "square": "e4"
+    },
+    {
+      "type": "square",
+      "square": "d4"
+    },
+    {
+      "type": "select-god",
+      "godId": "artemis"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "take-cover"
+    },
+    {
+      "type": "square",
+      "square": "a5"
+    },
+    {
+      "type": "square",
+      "square": "d5"
+    },
+    {
+      "type": "select-god",
+      "godId": "death"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "siphon"
+    },
+    {
+      "type": "square",
+      "square": "d4"
+    },
+    {
+      "type": "square",
+      "square": "e4"
+    },
+    {
+      "type": "square",
+      "square": "d5"
+    },
+    {
+      "type": "pass"
+    },
+    {
+      "type": "preview-upgrade",
+      "godId": "chiron",
+      "abilityId": "mount"
+    },
+    {
+      "type": "upgrade",
+      "abilityId": "mount"
+    },
+    {
+      "type": "preview-upgrade",
+      "godId": "medusa",
+      "abilityId": "slither"
+    },
+    {
+      "type": "upgrade",
+      "abilityId": "slither"
+    },
+    {
+      "type": "select-god",
+      "godId": "kangus"
+    },
+    {
+      "type": "select-ability",
+      "abilityId": "rage"
+    },
+    {
+      "type": "square",
+      "square": "d5"
+    },
+    {
+      "type": "rage-resolve",
+      "spareFriendly": false
+    }
+  ],
+  "state": {
+    "phase": "play",
+    "gameMode": "local",
+    "aiDifficulty": 10,
+    "board": {
+      "a2": {
+        "id": "white-pawn-0",
+        "type": "pawn",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": false,
+        "status": {
+          "frozenBy": "black"
+        }
+      },
+      "b2": {
+        "id": "white-pawn-1",
+        "type": "pawn",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": false,
+        "status": {
+          "frozenBy": "black"
+        }
+      },
+      "e1": {
+        "id": "white-king-4",
+        "type": "king",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": false,
+        "status": {}
+      },
+      "h2": {
+        "id": "white-pawn-7",
+        "type": "pawn",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": false,
+        "status": {
+          "frozenBy": "black"
+        }
+      },
+      "b7": {
+        "id": "white-bishop-5",
+        "type": "bishop",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": true,
+        "status": {}
+      },
+      "h7": {
+        "id": "black-pawn-7",
+        "type": "pawn",
+        "color": "black",
+        "controller": "black",
+        "hasMoved": false,
+        "status": {}
+      },
+      "h6": {
+        "id": "black-pawn-6",
+        "type": "pawn",
+        "color": "black",
+        "controller": "black",
+        "hasMoved": true,
+        "status": {}
+      },
+      "a5": {
+        "id": "black-pawn-0",
+        "type": "pawn",
+        "color": "black",
+        "controller": "black",
+        "hasMoved": true,
+        "status": {}
+      },
+      "g3": {
+        "id": "white-pawn-6",
+        "type": "pawn",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": true,
+        "status": {}
+      },
+      "g2": {
+        "id": "white-rook-7",
+        "type": "rook",
+        "color": "white",
+        "controller": "white",
+        "hasMoved": true,
+        "status": {}
+      },
+      "d4": {
+        "id": "black-king-4",
+        "type": "king",
+        "color": "black",
+        "controller": "black",
+        "hasMoved": true,
+        "status": {}
+      }
+    },
+    "players": {
+      "white": {
+        "name": "White Level 10 CPU",
+        "color": "white",
+        "gods": [
+          "chiron",
+          "artemis",
+          "kangus"
+        ],
+        "godSkins": {
+          "chiron": "base",
+          "artemis": "base",
+          "kangus": "base"
+        },
+        "orbs": {
+          "white": 9,
+          "black": 5
+        },
+        "graveyard": [
+          {
+            "piece": {
+              "id": "white-pawn-3",
+              "type": "pawn",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {
+                "ritual": {
+                  "owner": "white",
+                  "expires": "kangus",
+                  "level": 1
+                }
+              }
+            },
+            "capturedOnTurn": 8,
+            "capturedFrom": "d4"
+          },
+          {
+            "piece": {
+              "id": "white-bishop-2",
+              "type": "bishop",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 10,
+            "capturedFrom": "h6"
+          },
+          {
+            "piece": {
+              "id": "white-queen-3",
+              "type": "queen",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {
+                "ritual": {
+                  "owner": "white",
+                  "expires": "kangus",
+                  "level": 1
+                }
+              }
+            },
+            "capturedOnTurn": 20,
+            "capturedFrom": "c7"
+          },
+          {
+            "piece": {
+              "id": "white-knight-1",
+              "type": "knight",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {
+                "frozenBy": "black",
+                "ritual": {
+                  "owner": "white",
+                  "expires": "kangus",
+                  "level": 1
+                }
+              }
+            },
+            "capturedOnTurn": 24,
+            "capturedFrom": "f6"
+          },
+          {
+            "piece": {
+              "id": "white-pawn-2",
+              "type": "pawn",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {
+                "frozenBy": "black"
+              }
+            },
+            "capturedOnTurn": 39,
+            "capturedFrom": "c3"
+          },
+          {
+            "piece": {
+              "id": "white-knight-6",
+              "type": "knight",
+              "color": "white",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {
+                "frozenBy": "black",
+                "hired": true
+              }
+            },
+            "capturedOnTurn": 39,
+            "capturedFrom": "c5"
+          },
+          {
+            "piece": {
+              "id": "white-rook-0",
+              "type": "rook",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {
+                "ritual": {
+                  "owner": "white",
+                  "expires": "kangus",
+                  "level": 2
+                }
+              }
+            },
+            "capturedOnTurn": 46,
+            "capturedFrom": "d8"
+          },
+          {
+            "piece": {
+              "id": "white-pawn-5",
+              "type": "pawn",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 48,
+            "capturedFrom": "f4"
+          },
+          {
+            "piece": {
+              "id": "white-pawn-4",
+              "type": "pawn",
+              "color": "white",
+              "controller": "white",
+              "hasMoved": false,
+              "status": {
+                "frozenBy": "black"
+              }
+            },
+            "capturedOnTurn": 54,
+            "capturedFrom": "e2"
+          }
+        ],
+        "upgrades": {
+          "gallop": 2,
+          "mount": 2,
+          "charge": 2,
+          "take-cover": 2,
+          "stealth": 2,
+          "snipe": 2,
+          "ritual-sacrifice": 2,
+          "banana-peel": 2,
+          "rage": 2
+        }
+      },
+      "black": {
+        "name": "Black Level 10 CPU",
+        "color": "black",
+        "gods": [
+          "medusa",
+          "death",
+          "midas"
+        ],
+        "godSkins": {
+          "medusa": "base",
+          "death": "base",
+          "midas": "base"
+        },
+        "orbs": {
+          "white": 7,
+          "black": 3
+        },
+        "graveyard": [
+          {
+            "piece": {
+              "id": "black-pawn-2",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {
+                "movedThisTurn": true
+              }
+            },
+            "capturedOnTurn": 8,
+            "capturedFrom": "d4"
+          },
+          {
+            "piece": {
+              "id": "black-knight-6",
+              "type": "knight",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 9,
+            "capturedFrom": "h6"
+          },
+          {
+            "piece": {
+              "id": "black-queen-3",
+              "type": "queen",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 19,
+            "capturedFrom": "c7"
+          },
+          {
+            "piece": {
+              "id": "black-pawn-5",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 23,
+            "capturedFrom": "f6"
+          },
+          {
+            "piece": {
+              "id": "black-knight-1",
+              "type": "knight",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 24,
+            "capturedFrom": "c7"
+          },
+          {
+            "piece": {
+              "id": "black-pawn-4",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 25,
+            "capturedFrom": "f6"
+          },
+          {
+            "piece": {
+              "id": "black-pawn-3",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {
+                "frozenBy": "black"
+              }
+            },
+            "capturedOnTurn": 27,
+            "capturedFrom": "d5"
+          },
+          {
+            "piece": {
+              "id": "black-bishop-2",
+              "type": "bishop",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {
+                "frozenBy": "black"
+              }
+            },
+            "capturedOnTurn": 29,
+            "capturedFrom": "e6"
+          },
+          {
+            "piece": {
+              "id": "black-bishop-5",
+              "type": "bishop",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 31,
+            "capturedFrom": "d6"
+          },
+          {
+            "piece": {
+              "id": "black-rook-0",
+              "type": "rook",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 45,
+            "capturedFrom": "d8"
+          },
+          {
+            "piece": {
+              "id": "black-pawn-1",
+              "type": "pawn",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": false,
+              "status": {
+                "frozenBy": "black"
+              }
+            },
+            "capturedOnTurn": 53,
+            "capturedFrom": "b7"
+          },
+          {
+            "piece": {
+              "id": "black-rook-7",
+              "type": "rook",
+              "color": "black",
+              "controller": "black",
+              "hasMoved": true,
+              "status": {}
+            },
+            "capturedOnTurn": 55,
+            "capturedFrom": "e2"
+          }
+        ],
+        "upgrades": {
+          "captivate": 2,
+          "slither": 2,
+          "stone-gaze": 2,
+          "marked": 2,
+          "resurrect": 2,
+          "siphon": 2,
+          "barter": 2,
+          "military-funding": 2,
+          "leverage": 2
+        }
+      }
+    },
+    "activeColor": "white",
+    "whitePlayer": 1,
+    "draft": {
+      "order": [
+        "white",
+        "black",
+        "black",
+        "white",
+        "white",
+        "black"
+      ],
+      "pickIndex": 6,
+      "available": [
+        "quetzacoatl",
+        "anubis",
+        "teles",
+        "leonidas",
+        "salem",
+        "ares"
+      ]
+    },
+    "rested": [
+      "kangus",
+      "death",
+      "artemis",
+      "medusa"
+    ],
+    "round": 10,
+    "turn": 59,
+    "upgradeQueue": [],
+    "legalTargets": [],
+    "bananas": [
+      {
+        "square": "h1",
+        "owner": "white",
+        "expires": "god",
+        "level": 1
+      }
+    ],
+    "stealth": {
+      "white": [],
+      "black": []
+    },
+    "orbAnimations": [],
+    "nextOrbAnimationId": 32,
+    "captureAnimations": [],
+    "nextCaptureAnimationId": 22,
+    "nextPresentationId": 205,
+    "matchStats": {
+      "version": 1,
+      "gamesPlayed": 1,
+      "stalemates": 0,
+      "wins": [],
+      "seats": {},
+      "currentGame": {
+        "seats": {}
+      }
+    },
+    "history": [
+      "Black used Captivate with Medusa: King at e3 -> d4.",
+      "White used Take Cover with Artemis: Rook at g1 -> g2.",
+      "Black used Marked with Death: waited and gained 1 white orb.",
+      "White used Rage with Kangus Kong: captured every adjacent piece.",
+      "Black upgraded Leverage with Midas to level 2.",
+      "White upgraded Rage with Kangus Kong to level 2.",
+      "Black used Captivate with Medusa: Rook at d2 -> e2.",
+      "White used Gallop with Chiron: Bishop at g2 -> b7.",
+      "Black used Siphon with Death: stole 4 white orbs.",
+      "White used Take Cover with Artemis: Bishop at f1 -> g2.",
+      "Black used Barter with Midas: gave a white orb to complete the trade.",
+      "White used Goad with Kangus Kong: Pawn at g2 -> g3.",
+      "Black upgraded Military Funding with Midas to level 2.",
+      "White upgraded Banana Peel with Kangus Kong to level 2.",
+      "Black used Barter with Midas: King at e5 -> f4.",
+      "White used Take Cover with Artemis: Pawn at f2 -> f4.",
+      "Black used Captivate with Medusa: Rook at h8 -> d8.",
+      "White used Gallop with Chiron: Rook at d4 -> d8.",
+      "Black used Siphon with Death: stole 2 white orbs.",
+      "White used Goad with Kangus Kong: Rook at e4 -> d4.",
+      "Black upgraded Barter with Midas to level 2.",
+      "White upgraded Goad with Kangus Kong to level 2.",
+      "Black used Marked with Death: King at e7 -> d6.",
+      "White used Take Cover with Artemis: Rook at d4 -> e4.",
+      "Black used Captivate with Medusa: Rook at a8 -> d8.",
+      "White used Rage with Kangus Kong on Rook at d4.",
+      "Black used Barter with Midas: gave a white orb to complete the trade.",
+      "White used Gallop with Chiron: Rook at d2 -> d4.",
+      "Black upgraded Siphon with Death to level 2.",
+      "White upgraded Snipe with Artemis to level 2."
+    ],
+    "notice": "White to act. Choose an available god.",
+    "lastAction": "Black used Captivate with Medusa: King at e3 -> d4."
+  }
+}
